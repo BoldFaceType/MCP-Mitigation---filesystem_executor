@@ -28,7 +28,7 @@ Technical debt added:
 
 Decisions made:
 
-- `C:\Dev\projects\MCP-Mitigation---filesystem_executor` is the canonical Git checkout and SSoT for `BoldFaceType/MCP-Mitigation---filesystem_executor`.
+- `C:\Dev\projects\MCP-Mitigation---filesystem_executor` is the canonical Git checkout and SSoT for `BoldFaceType/MCPfs-Executor`.
 - The recent bounded MCP worker-plane prototype from `C:\Dev\projects\mcp-mitigation` was promoted into the canonical repo.
 - The canonical `main` branch was pushed directly after local hygiene, syntax, and MCP smoke verification.
 - Runtime audit output remains evidence, not source; `src/audit.jsonl` is ignored and was not committed.

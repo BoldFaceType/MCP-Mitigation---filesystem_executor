@@ -315,7 +315,7 @@ The main risk is accidentally creating an unsafe shell proxy. The mitigation is 
 ## Source Context
 
 - Local FastAPI prototype: `C:/Dev/projects/mcp-mitigation`
-- GitHub repo: `BoldFaceType/MCP-Mitigation---filesystem_executor`
+- GitHub repo: `BoldFaceType/MCPfs-Executor`
 - Drive docs: MCP Bootstrap Layer, MCP-Mitigation Filesystem Executor, MCP Code Execution Reference
 - Attached note: `MCP - tool protocol_CLI - execution substrate.md`
 - MCP spec checked via Context7: `modelcontextprotocol.io` 2025-11-25 specification
